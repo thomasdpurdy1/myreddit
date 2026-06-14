@@ -1,0 +1,32 @@
+# Secrets / credentials — never commit
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+credentials.json
+
+# Scraped output / leads
+leads.json
+*.out.json
+output/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Local binaries that don't belong in the repo
+setup-lightshot.exe
