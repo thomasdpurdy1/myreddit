@@ -1,0 +1,24 @@
+{
+  "name": "myreddit",
+  "version": "1.0.0",
+  "description": "A **read-only** tool that watches subreddits for posts matching your keywords, so you can find people to hire and reach out to them **manually**.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/thomasdpurdy1/myreddit.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/thomasdpurdy1/myreddit/issues"
+  },
+  "homepage": "https://github.com/thomasdpurdy1/myreddit#readme",
+  "dependencies": {
+    "playwright-core": "^1.60.0"
+  }
+}

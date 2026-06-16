@@ -28,5 +28,13 @@ Thumbs.db
 .vscode/
 *.swp
 
+# Dedicated Chrome profiles (hold logged-in sessions / cookies — never commit)
+.chrome-reddit/
+.chrome-fresh/
+.chrome-*/
+
+# Node / Playwright
+node_modules/
+
 # Local binaries that don't belong in the repo
 setup-lightshot.exe
