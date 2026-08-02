@@ -19,6 +19,6 @@
   },
   "homepage": "https://github.com/thomasdpurdy1/myreddit#readme",
   "dependencies": {
-    "playwright-core": "^1.60.0"
+    "playwright-core": "^1.61.1"
   }
 }
