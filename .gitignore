@@ -21,3 +21,8 @@ node_modules/
 
 # Local binaries that don't belong in the repo
 setup-lightshot.exe
+
+# Large binary files
+.chrome-new.zip
+*.dmg
+*.exe
